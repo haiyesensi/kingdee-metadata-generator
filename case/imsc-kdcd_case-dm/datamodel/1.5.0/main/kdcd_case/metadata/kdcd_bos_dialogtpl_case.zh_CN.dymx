@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>5OPCOZ1EOXPG</MasterId>
+  <Id>5OPCOZ1EOXPG</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdcd_bos_dialogtpl_case</Number>
+      <PkId>5OPCOZ43Z3J4</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>bos_dialogtpl样例</Name>
+      <Id>5OPCOZ1EOXPG</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdcd_bos_dialogtpl_case</Number>
+      <PkId>5OPCOZ4S7VMY</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>bos_dialogtpl样例</Name>
+      <Id>5OPCOZ1EOXPG</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1775030341731</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

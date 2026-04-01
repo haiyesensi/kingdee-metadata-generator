@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>5OPD0ZGWO8SH</MasterId>
+  <Id>5OPD0ZGWO8SH</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdcd_bos_basegrouptpl_cas</Number>
+      <PkId>5OPD0ZMNL5+2</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>bos_basegrouptpl样例</Name>
+      <Id>5OPD0ZGWO8SH</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdcd_bos_basegrouptpl_cas</Number>
+      <PkId>5OPD0ZNVMD7Z</PkId>
+      <DataXml>
+        <EntityMetadata>
+          <Items>
+            <MuliLangTextField>
+              <Features>
+                <Features>
+                  <Copyable>false</Copyable>
+                  <Ver>1</Ver>
+                </Features>
+              </Features>
+              <Id>8oq6R4m9CF</Id>
+              <Index>1</Index>
+              <DefValue/>
+              <Name>名称</Name>
+              <FieldName>fname</FieldName>
+              <EmptyText/>
+              <Key>name</Key>
+              <MustInput>true</MustInput>
+              <GL>true</GL>
+            </MuliLangTextField>
+          </Items>
+        </EntityMetadata>
+      </DataXml>
+      <Name>bos_basegrouptpl样例</Name>
+      <Id>5OPD0ZGWO8SH</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1775030570969</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

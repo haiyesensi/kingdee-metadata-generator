@@ -1,0 +1,1242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>56C89T765W6H</MasterId>
+  <Id>56C89T765W6H</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdcd_impclearance</Number>
+      <PkId>5LVFKY/NIVEX</PkId>
+      <DataXml>
+        <FormMetadata>
+          <Items>
+            <BillFormAp action="edit" oid="00305e8b000005ac">
+              <Rules>
+                <FormRule action="edit" oid="57WUV6SBCD/W">
+                  <Description>当状态为暂存</Description>
+                </FormRule>
+                <FormRule action="edit" oid="58I1FXAKC4=L">
+                  <Description>是否结算费用</Description>
+                </FormRule>
+                <FormRule action="edit" oid="5=3D+/BXJXZU">
+                  <Description>审核操作后按钮置灰，反之不锁定</Description>
+                </FormRule>
+                <FormRule action="edit" oid="5=3E1IAW+PS0">
+                  <Description>单证审核操作后按钮置灰，反之不锁定</Description>
+                </FormRule>
+                <FormRule action="edit" oid="5=3MW64D=0TN">
+                  <Description>报关状态为草单时不显示货代反馈信息</Description>
+                </FormRule>
+              </Rules>
+              <MobListMeta>
+                <FormMetadata>
+                  <Items>
+                    <CardListColumnAp action="edit" oid="33Z=LFK52GP5">
+                      <Name>单据状态</Name>
+                    </CardListColumnAp>
+                    <CardListColumnAp action="edit" oid="33Z=LFK538AG">
+                      <Name>组织.名称</Name>
+                    </CardListColumnAp>
+                    <CardFlexPanelAp action="edit" oid="33Z=LFK538AF">
+                      <Name>卡片布局容器</Name>
+                    </CardFlexPanelAp>
+                    <MobFilterPanelAp action="edit" oid="33Z=LFK52GP4">
+                      <Name>过滤项2</Name>
+                    </MobFilterPanelAp>
+                  </Items>
+                </FormMetadata>
+              </MobListMeta>
+              <MobMeta>
+                <FormMetadata>
+                  <Name>kdcd_单据带组织模板</Name>
+                  <Items>
+                    <MobileBillFormAp action="edit" oid="c11cd0e8000008ac">
+                      <Name>kdcd_单据带组织模板</Name>
+                    </MobileBillFormAp>
+                    <LayoutFlexAp action="edit" oid="33Z=LFK52GP0">
+                      <Name>字段布局容器</Name>
+                    </LayoutFlexAp>
+                    <LayoutFlexAp action="edit" oid="33Z=LFK52GP3">
+                      <Name>字段布局容器</Name>
+                    </LayoutFlexAp>
+                    <LayoutFlexAp action="edit" oid="33Z=LFK538AB">
+                      <Name>字段布局容器</Name>
+                    </LayoutFlexAp>
+                    <FieldAp action="edit" oid="33Z=LFK52GP1">
+                      <Name>单据状态</Name>
+                    </FieldAp>
+                    <FieldAp action="edit" oid="33Z=LFK538AE">
+                      <Name>组织</Name>
+                    </FieldAp>
+                    <FieldAp action="edit" oid="33Z=LFK538AC">
+                      <Name>审核人</Name>
+                    </FieldAp>
+                    <FieldAp action="edit" oid="33Z=LFK52GP2">
+                      <Name>创建人</Name>
+                    </FieldAp>
+                    <MBarItemAp action="edit" oid="33Z=LFK538AD">
+                      <Name>提交</Name>
+                    </MBarItemAp>
+                  </Items>
+                </FormMetadata>
+              </MobMeta>
+              <ListMeta>
+                <FormMetadata>
+                  <Items>
+                    <BarItemAp action="edit" oid="0yWLQ8PU6F">
+                      <Name>新增</Name>
+                      <DropdownItems>
+                        <DropdownItem action="edit" oid="PQLN73CP7GT">
+                          <Title>复制</Title>
+                        </DropdownItem>
+                      </DropdownItems>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="Aak23Vu13H">
+                      <Name>删除</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="MO05gqJEeU">
+                      <Name>提交</Name>
+                      <DropdownItems>
+                        <DropdownItem action="edit" oid="PQLN73CP/21">
+                          <Title>撤销</Title>
+                        </DropdownItem>
+                      </DropdownItems>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="uHvxKD6I88">
+                      <Name>反审核</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="V6jfEWRkZc">
+                      <Name>审核推送</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="MKU58uKZ84">
+                      <Name>打印</Name>
+                      <DropdownItems>
+                        <DropdownItem action="edit" oid="/A=8+=N+IPP7">
+                          <Title>设置</Title>
+                        </DropdownItem>
+                      </DropdownItems>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="jHhuuReL8I">
+                      <Name>复核清关</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="A56hDFBpw4">
+                      <Name>审核</Name>
+                      <DropdownItems>
+                        <DropdownItem action="edit" oid="PQLN73CP/22">
+                          <Title>反审核</Title>
+                        </DropdownItem>
+                      </DropdownItems>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="pb0I0WrrQ1">
+                      <Name>多票清关</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="9xaXFG9Vaw">
+                      <Name>清关反馈</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="S9O7v7XRoh">
+                      <Name>反馈清关(作废)</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="Mf8RYFI7ix">
+                      <Name>单证驳回</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="7BGSAbExHw">
+                      <Name>驳回原因</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="AYnsp4QycK">
+                      <Name>单证审核</Name>
+                      <DropdownItems>
+                        <DropdownItem action="edit" oid="5=6IM/GF4HFW">
+                          <Title>撤销单证审核</Title>
+                        </DropdownItem>
+                      </DropdownItems>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="ykkB92b37w">
+                      <Name>缴税单证上传</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="spA8Q1ktNV">
+                      <Name>费用上报</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="h5dU01y1Hl">
+                      <Name>联查</Name>
+                      <DropdownItems>
+                        <DropdownItem action="edit" oid="581QXK/7DW2E">
+                          <Title>上查</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="581QXK/7F+5U">
+                          <Title>下查</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="581QXK/7DW2F">
+                          <Title>全流程跟踪</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="581QXK/7F+5V">
+                          <Title>后台下推</Title>
+                        </DropdownItem>
+                      </DropdownItems>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="54aiiFUFOC">
+                      <Name>更多</Name>
+                      <DropdownItems>
+                        <DropdownItem action="edit" oid="/VN+UJIQ4F3I">
+                          <Title>引入数据</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="/VN+UJIQ3ZYM">
+                          <Title>查看引入结果</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="/VN+UJIQ3ZYL">
+                          <Title>引出数据（按引出模板）</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="/VN+UJIQ4F3J">
+                          <Title>引出数据（按列表）</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="/VN+UJIQ3ZYN">
+                          <Title>引出数据（按引入模板）</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="0H1SAJMK4VW0">
+                          <Title>查看引出结果</Title>
+                        </DropdownItem>
+                        <DropdownItem action="edit" oid="1U=SYGKEBG6F">
+                          <Title>引入引出个性化设置</Title>
+                        </DropdownItem>
+                      </DropdownItems>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="tNIjAHIe0E">
+                      <Name>刷新</Name>
+                    </BarItemAp>
+                    <BarItemAp action="edit" oid="e6OJ7g8Xyh">
+                      <Name>退出</Name>
+                    </BarItemAp>
+                    <ComboListColumnAp action="edit" oid="57X7B67O3C1J">
+                      <Name>清关状态</Name>
+                    </ComboListColumnAp>
+                    <ListColumnAp action="edit" oid="58MFNJS8410N">
+                      <Name>提单号</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="58O=5CDV8JAW">
+                      <Name>储运托单号</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="58MFQE5DTACE">
+                      <Name>国际运单号</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="58MFNY5X+82B">
+                      <Name>物流负责人</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="58MFON8VROP2">
+                      <Name>关务代理</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="5=7PE7LMAERM">
+                      <Name>发货组织</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="5892+/NTH4Z/">
+                      <Name>销售组织</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG61ISM41O">
+                      <Name>销售组</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG654C5XB1">
+                      <Name>销售部门</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG67QWT9BJ">
+                      <Name>销售员</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG6ASVEQ+B">
+                      <Name>最终客户</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG6GUXXX2D">
+                      <Name>收货客户</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG6ISP4=RL">
+                      <Name>付款条件</Name>
+                    </ListColumnAp>
+                    <DateListColumnAp action="edit" oid="56RG6RZ67P2W">
+                      <Name>要求交货时间</Name>
+                    </DateListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG7/2G5QZ9">
+                      <Name>收货联系人</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG721ZL//2">
+                      <Name>始发港</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG76FKBWH3">
+                      <Name>始发港中文名</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG7FX+M7LI">
+                      <Name>始发港英文名</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG7I7+M4R6">
+                      <Name>目的港</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG7NRM9JL1">
+                      <Name>目的港中文名</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG7QEV1/WF">
+                      <Name>航次</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="56RG7RL3Y7P6">
+                      <Name>船名</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="594PNJKANG4U">
+                      <Name>创建人</Name>
+                    </ListColumnAp>
+                    <DateListColumnAp action="edit" oid="594PNLFKZM9O">
+                      <Name>创建时间</Name>
+                    </DateListColumnAp>
+                    <DateListColumnAp action="edit" oid="594PNXC68B7+">
+                      <Name>修改时间</Name>
+                    </DateListColumnAp>
+                    <ListColumnAp action="edit" oid="594PO102OW8Z">
+                      <Name>修改人</Name>
+                    </ListColumnAp>
+                    <DateListColumnAp action="edit" oid="5ACDRXO+B=33">
+                      <Name>清关完成时间</Name>
+                    </DateListColumnAp>
+                    <ListColumnAp action="edit" oid="5ACDRUOKJGLA">
+                      <Name>清关单号(货代)</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="5ACSDCXSN8TD">
+                      <Name>费用归属部门</Name>
+                    </ListColumnAp>
+                    <ListColumnAp action="edit" oid="5ACSAAUH5D8+">
+                      <Name>财务费用项目</Name>
+                    </ListColumnAp>
+                    <DecimalListColumnAp action="edit" oid="5ACSBRHJMCEW">
+                      <Name>数量</Name>
+                    </DecimalListColumnAp>
+                    <ListColumnAp action="edit" oid="5ACSBY3UQSKH">
+                      <Name>币别</Name>
+                    </ListColumnAp>
+                    <DecimalListColumnAp action="edit" oid="5ACSC38UJGLT">
+                      <Name>净价</Name>
+                    </DecimalListColumnAp>
+                    <DecimalListColumnAp action="edit" oid="5ACSCG44AH2G">
+                      <Name>含税单价</Name>
+                    </DecimalListColumnAp>
+                    <CheckBoxListColumnAp action="edit" oid="5ACSCJZJAZPJ">
+                      <Name>是否含税</Name>
+                    </CheckBoxListColumnAp>
+                    <ListColumnAp action="edit" oid="5ACSCNY90V8W">
+                      <Name>税率</Name>
+                    </ListColumnAp>
+                    <DecimalListColumnAp action="edit" oid="5ACSCTAYMORY">
+                      <Name>不含税金额</Name>
+                    </DecimalListColumnAp>
+                    <DecimalListColumnAp action="edit" oid="5ACSCZ7ZEWBN">
+                      <Name>税额</Name>
+                    </DecimalListColumnAp>
+                    <DecimalListColumnAp action="edit" oid="5ACSD22XEVVC">
+                      <Name>含税金额</Name>
+                    </DecimalListColumnAp>
+                    <CheckBoxListColumnAp action="edit" oid="5B4UGGP=VQFY">
+                      <Name>已推送结算</Name>
+                    </CheckBoxListColumnAp>
+                  </Items>
+                </FormMetadata>
+              </ListMeta>
+            </BillFormAp>
+            <EntryAp action="edit" oid="cXo19K0W82">
+              <Name>费用明细</Name>
+            </EntryAp>
+            <EntryAp action="edit" oid="33Z=LFK538A9">
+              <Name>物料信息行</Name>
+            </EntryAp>
+            <AdvConSummaryPanelAp action="edit" oid="33Z=LFK52GOX">
+              <Name>高级面板摘要容器</Name>
+            </AdvConSummaryPanelAp>
+            <AdvConToolbarAp action="edit" oid="33Z=LFK538A7">
+              <Name>高级面板工具栏</Name>
+            </AdvConToolbarAp>
+            <AdvConChildPanelAp action="edit" oid="33Z=LFK52GOY">
+              <Name>高级面板子容器</Name>
+            </AdvConChildPanelAp>
+            <AdvConBarItemAp action="edit" oid="33Z=LFK538A8">
+              <Name>增行</Name>
+            </AdvConBarItemAp>
+            <AdvConBarItemAp action="edit" oid="33Z=LFK52GOZ">
+              <Name>删行</Name>
+            </AdvConBarItemAp>
+            <EntryFieldAp action="edit" oid="33Z=LFK52GP+">
+              <Name>修改人</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="33Z=LFK538A=">
+              <Name>修改时间</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="2k5EeodRPq">
+              <Name>柜号</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="NAG7URPDi9">
+              <Name>铅封号</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="dGcbBAEWTb">
+              <Name>物料明细行ID</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="UPVQ6JBqF6">
+              <Name>包装行ID</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="i54M1q4bI7">
+              <Name>物料编码</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="sgDviVLyqF">
+              <Name>物料名称</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="3LhmH4aKHv">
+              <Name>销售单位(PCS)</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="rrPVuxBzTn">
+              <Name>销售数量(PCS)</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="aqKJZr5OwE">
+              <Name>是否赠品</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="pqx84tt40n">
+              <Name>包装单位</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="r7s4704BK2">
+              <Name>包装尺寸（mm）</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="TcdhMQSUv0">
+              <Name>单位包装数量</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="rpDkKciDDI">
+              <Name>托数</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="Tue7JRxJ33">
+              <Name>重量计量单位</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="h3A2L1MHtV">
+              <Name>总毛重（KG）</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="O8cEgZdaSW">
+              <Name>总净重（KG）</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="VdUTgbrNmT">
+              <Name>体积计量单位</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="L92z4sMWn2">
+              <Name>总体积（m³）</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="bzY7MBYd00">
+              <Name>产品型号</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="DQFvm9DQP0">
+              <Name>产品型号</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="dSldor2Wfo">
+              <Name>财务分类</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="YA591bX88T">
+              <Name>输出功率（W）</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="QpNIVwkEsJ">
+              <Name>等级</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="LFaMqV1UE9">
+              <Name>额定功率（W）</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="gS1BfTgng4">
+              <Name>转换效率（%）</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="O1mhP2TsWK">
+              <Name>品牌</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="TwxRkZ2S4u">
+              <Name>品牌名称</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="7WfWQkBpKn">
+              <Name>报关中文名</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="zL6cG0rgw4">
+              <Name>报关英文名称</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="Ad52z63Aur">
+              <Name>申报要素</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="RaQ8ehXeNr">
+              <Name>单价</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="4IacczwpQM">
+              <Name>税率</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="6t957vcU8k">
+              <Name>税率(%)</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="unqbDJf1z1">
+              <Name>不含税金额</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="n9ikRvHHWC">
+              <Name>含税金额</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="sT61rvRYis">
+              <Name>税额</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="VGuMe51c9b">
+              <Name>费用承担部门</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="6ygr7WxjlP">
+              <Name>发货基地</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="ZACeF04saD">
+              <Name>境内货源地</Name>
+            </EntryFieldAp>
+            <BarItemAp action="edit" oid="Xf7Rqm0BMV">
+              <Name>反审核</Name>
+            </BarItemAp>
+            <BarItemAp action="edit" oid="nj1AgE6xJZ">
+              <Name>费用计算</Name>
+              <DropdownItems>
+                <DropdownItem action="edit" oid="58C1R=9/R9P=">
+                  <Title>推送结算</Title>
+                </DropdownItem>
+              </DropdownItems>
+            </BarItemAp>
+            <BarItemAp action="edit" oid="ourNJTqK9k">
+              <Name>单证驳回</Name>
+              <DropdownItems>
+                <DropdownItem action="edit" oid="5A92YKQ/HG=6">
+                  <Title>查看驳回原因</Title>
+                </DropdownItem>
+              </DropdownItems>
+            </BarItemAp>
+            <BarItemAp action="edit" oid="plwFWKZmZ7">
+              <Name>单证审核</Name>
+              <DropdownItems>
+                <DropdownItem action="edit" oid="5=6IK6AHMO1S">
+                  <Title>撤销单证审核</Title>
+                </DropdownItem>
+              </DropdownItems>
+            </BarItemAp>
+            <BarItemAp action="edit" oid="0zOe9q8mFa">
+              <Name>刷新</Name>
+            </BarItemAp>
+            <EntryFieldAp action="edit" oid="IV2Q9ItFw9">
+              <Name>修改人</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="WZIA6V9ipc">
+              <Name>修改时间</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="YuIbrOiB2N">
+              <Name>费用项目</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="JUGnwIIeZc">
+              <Name>数量</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="7vKcHqjM6X">
+              <Name>币别</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="bUZacvrWsi">
+              <Name>净价</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="JgXE4OvtMt">
+              <Name>含税单价</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="M6IcT7BeJ8">
+              <Name>是否含税</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="3dAgJFmk3b">
+              <Name>税率</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="KBpFDZpf9t">
+              <Name>不含税金额</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="QIS0JXFldG">
+              <Name>税额</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="8b3gpCBU23">
+              <Name>含税金额</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="hrbWiqfKI8">
+              <Name>费用归属部门</Name>
+            </EntryFieldAp>
+            <EntryFieldAp action="edit" oid="0vB1m1bXhF">
+              <Name>已推送结算</Name>
+            </EntryFieldAp>
+            <FieldAp action="edit" oid="xhI00L4Wre">
+              <Name>订货客户</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="c6z0HzByPq">
+              <Name>最终客户</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="5yGxEoP7GY">
+              <Name>贸易性质</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="KkIyUJzxCp">
+              <Name>销售部门</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="sF4D20mwaT">
+              <Name>发货组织</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="Rz0vIYUcIe">
+              <Name>销售组</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="e2mcx2R7xh">
+              <Name>销售员</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="jMxqOPBoXc">
+              <Name>收货客户</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="quA7jQSqf2">
+              <Name>收货联系人</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="1DBbGrVT1D">
+              <Name>收货人联系电话</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="DRQRvLuhGw">
+              <Name>付款条件</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="7kxTX4KwBH">
+              <Name>提单类型</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="nFsJjnyFFw">
+              <Name>提单签发人</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="aJ5rHLu1TL">
+              <Name>要求交货时间</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="6pjYSlIU5s">
+              <Name>托运类型</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="TZQW3GopTI">
+              <Name>始发港</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="B18OFSiR1a">
+              <Name>始发港中文名</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="DicUcUPqr3">
+              <Name>始发港英文名</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="8StsefqJer">
+              <Name>始发港区</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="5hR878esRM">
+              <Name>贸易国</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="886UjotxAW">
+              <Name>运抵国</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="VDMDaJysVu">
+              <Name>目的港</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="AcRVMbZ53B">
+              <Name>目的港中文名</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="5pZWrKRONs">
+              <Name>目的港英文名</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="86qqOOx2Jv">
+              <Name>船名</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="UKs1AACeFf">
+              <Name>航次</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="8TQ5tsoLNx">
+              <Name>一级航线</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="WZywFPGWVU">
+              <Name>二级航线</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="iYcjzWFOND">
+              <Name>ETD</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="9evKqiP6P1">
+              <Name>ETA</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="o63xV06ttt">
+              <Name>提单号</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="RdYIIqyplq">
+              <Name>国际运输任务ID</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="0IzuJ3J918">
+              <Name>缴税单证文件</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="bGVHye7QT2">
+              <Name>缴税单证上传时间</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="EeHzWgT7Jf">
+              <Name>缴税单证上传人</Name>
+            </FieldAp>
+            <AdvConSummaryPanelAp action="edit" oid="WpTrg3xQrh">
+              <Name>高级面板摘要容器</Name>
+            </AdvConSummaryPanelAp>
+            <AdvConToolbarAp action="edit" oid="LRacMr4Qqq">
+              <Name>高级面板工具栏</Name>
+            </AdvConToolbarAp>
+            <AdvConChildPanelAp action="edit" oid="1E603NUdzP">
+              <Name>高级面板子容器</Name>
+            </AdvConChildPanelAp>
+            <FieldAp action="edit" oid="jKPLbyfbTz">
+              <Name>储运托单号</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="wse6UPTG9m">
+              <Name>国际运单号</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="mRMilbg4Q5">
+              <Name>业务日期</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="Gk3Sia5N8P">
+              <Name>销售组织</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="T2IJy017Ew">
+              <Name>清关状态</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="d6k0R3vExb">
+              <Name>关务代理</Name>
+              <CtlTips>
+                <Tips>
+                  <Content>通过价格库查找供应商</Content>
+                </Tips>
+              </CtlTips>
+            </FieldAp>
+            <FieldAp action="edit" oid="DenIGQZoTh">
+              <Name>关务代理</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="T2WeX7wwRT">
+              <Name>包装种类</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="OiFmhZj3Lf">
+              <Name>付款类型</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="ANFuRskHBB">
+              <Name>缴税单证号</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="GHdwuuJKXp">
+              <Name>是否结算费用</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="kdRim95jBN">
+              <Name>物流负责人</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="0yL1zN3yKB">
+              <Name>清关完成时间</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="4kZ5EKdFUe">
+              <Name>清关单号</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="2I6yLPsFRY">
+              <Name>清关附件</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="6sI9Q5eBAy">
+              <Name>其他</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="w1uM4fhmb5">
+              <Name>单证审核人</Name>
+            </FieldAp>
+            <FieldAp action="edit" oid="f7s9WsVH71">
+              <Name>单证审核时间</Name>
+            </FieldAp>
+            <FieldsetPanelAp action="edit" oid="i1L8oCeLs0">
+              <Name>订舱信息</Name>
+            </FieldsetPanelAp>
+            <AdvConAp action="edit" oid="33Z=LFK538A6">
+              <Name>物料信息行</Name>
+            </AdvConAp>
+            <AdvConAp action="edit" oid="iwjHArFsMZ">
+              <Name>费用明细</Name>
+            </AdvConAp>
+            <AttachmentPanelAp action="edit" oid="AuzOfoiPCK">
+              <Name>发票箱单</Name>
+            </AttachmentPanelAp>
+            <AttachmentPanelAp action="edit" oid="6hcUl83ABz">
+              <Name>提单</Name>
+            </AttachmentPanelAp>
+            <AttachmentPanelAp action="edit" oid="R0odq9qbzM">
+              <Name>发票</Name>
+            </AttachmentPanelAp>
+            <AttachmentPanelAp action="edit" oid="8w502s8WuC">
+              <Name>原产地证</Name>
+            </AttachmentPanelAp>
+            <FieldsetPanelAp action="edit" oid="qv7cAVhfa6">
+              <Name>货代反馈信息</Name>
+            </FieldsetPanelAp>
+          </Items>
+        </FormMetadata>
+      </DataXml>
+      <Name>Document Template with Organization</Name>
+      <Id>56C89T765W6H</Id>
+      <LocaleId>en_US</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdcd_impclearance</Number>
+      <PkId>5LVFKY1LOKGO</PkId>
+      <DataXml>
+        <EntityMetadata>
+          <Items>
+            <BillEntity action="edit" oid="00305e8b000007ac">
+              <Rules>
+                <BizRule action="edit" oid="5=7/37Y7OF2+">
+                  <Description>根据清关文件设置清关状态</Description>
+                </BizRule>
+                <BizRule action="edit" oid="5=70NYC022OS">
+                  <Description>删除清关文件设置清关状态</Description>
+                </BizRule>
+                <BizRule action="edit" oid="5=7V/PEO+FR7">
+                  <Description>关务代理文本清理同步清理基础资料</Description>
+                </BizRule>
+              </Rules>
+              <Operations>
+                <Operation action="edit" oid="c91d5125000036ac">
+                  <Validations>
+                    <ConditionValidation action="edit" oid="5AC48W308R/8">
+                      <Description>单证已上传不允许反审核</Description>
+                      <Message>货代已反馈单证，不允许反审核</Message>
+                    </ConditionValidation>
+                  </Validations>
+                </Operation>
+                <Operation action="edit" oid="33Z=LFK52GP/">
+                  <Name>新增分录</Name>
+                </Operation>
+                <Operation action="edit" oid="33Z=LFK538AA">
+                  <Name>删除分录</Name>
+                </Operation>
+                <Operation action="edit" oid="56JRIYTDAF/G">
+                  <Name>新增分录</Name>
+                </Operation>
+                <Operation action="edit" oid="57WWH8FR=VRH">
+                  <Name>费用计算</Name>
+                </Operation>
+                <Operation action="edit" oid="581S5EL7QRD3">
+                  <Name>后台下推</Name>
+                </Operation>
+                <Operation action="edit" oid="58C1Q/R=LL65">
+                  <Name>推送结算</Name>
+                </Operation>
+                <Operation action="edit" oid="58J2U018A/VI">
+                  <Name>保存</Name>
+                  <Validations>
+                    <MustInputValidation action="edit" oid="58J2T7RV05A8">
+                      <Description>字段值合规性校验</Description>
+                    </MustInputValidation>
+                  </Validations>
+                </Operation>
+                <Operation action="edit" oid="58W6H=7J960L">
+                  <Name>费用上报</Name>
+                </Operation>
+                <Operation action="edit" oid="58W6JN9L6HFI">
+                  <Name>货损上报</Name>
+                </Operation>
+                <Operation action="edit" oid="59BAE1WL3XBI">
+                  <OpBizRules>
+                    <OpBizRuleElement action="edit" oid="5=6HQJFCPG68">
+                      <PreconditionDesc>是否已存在国际月度费用</PreconditionDesc>
+                      <Name>清关费用推送结算</Name>
+                    </OpBizRuleElement>
+                  </OpBizRules>
+                  <Name>单证审核</Name>
+                  <Validations>
+                    <ConditionValidation action="edit" oid="59BAL/MA=K27">
+                      <Description>清关单证已上传状态才可审</Description>
+                      <Message>需清关单证已上传状态才可进行单证审核</Message>
+                    </ConditionValidation>
+                  </Validations>
+                </Operation>
+                <Operation action="edit" oid="5=6IIPU4/WP=">
+                  <Name>撤销单证审核</Name>
+                  <Validations>
+                    <ConditionValidation action="edit" oid="5=6ID58T9I/D">
+                      <Description>单证已审核才允许撤销</Description>
+                      <Message>单证已审核才允许撤销</Message>
+                    </ConditionValidation>
+                    <ConditionValidation action="edit" oid="5=6IIHS4XRH8">
+                      <Description>校验是否已清理下游国际月度费用明细</Description>
+                      <Message>请先清理国际月度费用明细后再撤销</Message>
+                    </ConditionValidation>
+                  </Validations>
+                </Operation>
+                <Operation action="edit" oid="5A92RPI3T4+3">
+                  <Name>单证驳回</Name>
+                  <Validations>
+                    <ConditionValidation action="edit" oid="5A92PBH/4=ZF">
+                      <Description>单证已上传可驳回</Description>
+                      <Message>当前非单证已上传状态</Message>
+                    </ConditionValidation>
+                  </Validations>
+                </Operation>
+                <Operation action="edit" oid="5A92VZJCPEG8">
+                  <Name>查看驳回原因</Name>
+                </Operation>
+              </Operations>
+            </BillEntity>
+            <EntryEntity action="edit" oid="33Z=LFK538A9">
+              <Name>物料信息行</Name>
+            </EntryEntity>
+            <ModifierField action="edit" oid="33Z=LFK52GP+">
+              <Name>修改人</Name>
+            </ModifierField>
+            <ModifyDateField action="edit" oid="33Z=LFK538A=">
+              <Name>修改日期</Name>
+            </ModifyDateField>
+            <DateField action="edit" oid="mRMilbg4Q5">
+              <Name>业务日期</Name>
+            </DateField>
+            <CustomerField action="edit" oid="xhI00L4Wre">
+              <Name>订货客户</Name>
+            </CustomerField>
+            <OrgField action="edit" oid="sF4D20mwaT">
+              <Name>发货组织</Name>
+            </OrgField>
+            <ComboField action="edit" oid="5yGxEoP7GY">
+              <Name>贸易性质</Name>
+              <Items>
+                <ComboItem action="edit" oid="1">
+                  <Caption>出口</Caption>
+                </ComboItem>
+                <ComboItem action="edit" oid="2">
+                  <Caption>进口</Caption>
+                </ComboItem>
+              </Items>
+            </ComboField>
+            <OrgField action="edit" oid="KkIyUJzxCp">
+              <Name>销售部门</Name>
+            </OrgField>
+            <BasedataField action="edit" oid="Rz0vIYUcIe">
+              <Name>销售组</Name>
+            </BasedataField>
+            <TextField action="edit" oid="wse6UPTG9m">
+              <Name>国际运单号</Name>
+            </TextField>
+            <BasedataField action="edit" oid="e2mcx2R7xh">
+              <Name>销售员</Name>
+            </BasedataField>
+            <CustomerField action="edit" oid="c6z0HzByPq">
+              <Name>最终客户</Name>
+            </CustomerField>
+            <CustomerField action="edit" oid="jMxqOPBoXc">
+              <Name>收货客户</Name>
+            </CustomerField>
+            <LargeTextField action="edit" oid="DRQRvLuhGw">
+              <Name>付款条件</Name>
+            </LargeTextField>
+            <ComboField action="edit" oid="7kxTX4KwBH">
+              <Name>提单类型</Name>
+            </ComboField>
+            <ComboField action="edit" oid="nFsJjnyFFw">
+              <Name>提单签发人</Name>
+            </ComboField>
+            <DateField action="edit" oid="aJ5rHLu1TL">
+              <Name>要求交货时间</Name>
+            </DateField>
+            <TextField action="edit" oid="quA7jQSqf2">
+              <Name>收货联系人</Name>
+            </TextField>
+            <TextField action="edit" oid="1DBbGrVT1D">
+              <Name>收货人联系电话</Name>
+            </TextField>
+            <ComboField action="edit" oid="6pjYSlIU5s">
+              <Name>托运类型</Name>
+              <Items>
+                <ComboItem action="edit" oid="FCL">
+                  <Caption>整箱</Caption>
+                </ComboItem>
+                <ComboItem action="edit" oid="LCL">
+                  <Caption>拼箱</Caption>
+                </ComboItem>
+              </Items>
+            </ComboField>
+            <BasedataField action="edit" oid="TZQW3GopTI">
+              <Name>始发港</Name>
+            </BasedataField>
+            <TextField action="edit" oid="B18OFSiR1a">
+              <Name>始发港中文名</Name>
+            </TextField>
+            <TextField action="edit" oid="DicUcUPqr3">
+              <Name>始发港英文名</Name>
+            </TextField>
+            <BasedataField action="edit" oid="VDMDaJysVu">
+              <Name>目的港</Name>
+            </BasedataField>
+            <TextField action="edit" oid="AcRVMbZ53B">
+              <Name>目的港中文名</Name>
+            </TextField>
+            <TextField action="edit" oid="5pZWrKRONs">
+              <Name>目的港英文名</Name>
+            </TextField>
+            <TextField action="edit" oid="UKs1AACeFf">
+              <Name>航次</Name>
+            </TextField>
+            <TextField action="edit" oid="86qqOOx2Jv">
+              <Name>船名</Name>
+            </TextField>
+            <BasedataField action="edit" oid="8TQ5tsoLNx">
+              <Name>一级航线</Name>
+            </BasedataField>
+            <BasedataField action="edit" oid="WZywFPGWVU">
+              <Name>二级航线</Name>
+            </BasedataField>
+            <DateField action="edit" oid="iYcjzWFOND">
+              <Name>ETD</Name>
+            </DateField>
+            <DateField action="edit" oid="9evKqiP6P1">
+              <Name>ETA</Name>
+            </DateField>
+            <SupplierField action="edit" oid="DenIGQZoTh">
+              <Name>关务代理</Name>
+            </SupplierField>
+            <TextField action="edit" oid="T2WeX7wwRT">
+              <Name>包装种类</Name>
+            </TextField>
+            <DateField action="edit" oid="0yL1zN3yKB">
+              <Name>清关完成时间</Name>
+            </DateField>
+            <TextField action="edit" oid="4kZ5EKdFUe">
+              <Name>清关单号</Name>
+            </TextField>
+            <ComboField action="edit" oid="OiFmhZj3Lf">
+              <Name>付款类型</Name>
+              <Items>
+                <ComboItem action="edit" oid="A">
+                  <Caption>自付</Caption>
+                </ComboItem>
+                <ComboItem action="edit" oid="B">
+                  <Caption>供应商垫付</Caption>
+                </ComboItem>
+              </Items>
+            </ComboField>
+            <TextField action="edit" oid="ANFuRskHBB">
+              <Name>缴税单证号</Name>
+            </TextField>
+            <AttachmentField action="edit" oid="0IzuJ3J918">
+              <Name>缴税单证文件</Name>
+            </AttachmentField>
+            <DateTimeField action="edit" oid="bGVHye7QT2">
+              <Name>缴税单证上传时间</Name>
+            </DateTimeField>
+            <UserField action="edit" oid="EeHzWgT7Jf">
+              <Name>缴税单证上传人</Name>
+            </UserField>
+            <TextField action="edit" oid="2k5EeodRPq">
+              <Name>柜号</Name>
+            </TextField>
+            <TextField action="edit" oid="NAG7URPDi9">
+              <Name>铅封号</Name>
+            </TextField>
+            <BigIntField action="edit" oid="UPVQ6JBqF6">
+              <Name>包装行ID</Name>
+            </BigIntField>
+            <MaterielField action="edit" oid="i54M1q4bI7">
+              <Name>物料编码</Name>
+            </MaterielField>
+            <BasedataPropField action="edit" oid="sgDviVLyqF">
+              <Name>物料名称</Name>
+            </BasedataPropField>
+            <UnitField action="edit" oid="3LhmH4aKHv">
+              <Name>销售单位(PCS)</Name>
+            </UnitField>
+            <QtyField action="edit" oid="rrPVuxBzTn">
+              <Name>销售数量(PCS)</Name>
+            </QtyField>
+            <CheckBoxField action="edit" oid="aqKJZr5OwE">
+              <Name>是否赠品</Name>
+            </CheckBoxField>
+            <UnitField action="edit" oid="pqx84tt40n">
+              <Name>包装单位</Name>
+            </UnitField>
+            <TextField action="edit" oid="r7s4704BK2">
+              <Name>包装尺寸（mm）</Name>
+            </TextField>
+            <IntegerField action="edit" oid="TcdhMQSUv0">
+              <Name>单位包装数量</Name>
+            </IntegerField>
+            <QtyField action="edit" oid="rpDkKciDDI">
+              <Name>托数</Name>
+            </QtyField>
+            <UnitField action="edit" oid="Tue7JRxJ33">
+              <Name>重量计量单位</Name>
+            </UnitField>
+            <QtyField action="edit" oid="h3A2L1MHtV">
+              <Name>总毛重（KG）</Name>
+            </QtyField>
+            <QtyField action="edit" oid="O8cEgZdaSW">
+              <Name>总净重（KG）</Name>
+            </QtyField>
+            <UnitField action="edit" oid="VdUTgbrNmT">
+              <Name>体积计量单位</Name>
+            </UnitField>
+            <QtyField action="edit" oid="L92z4sMWn2">
+              <Name>总体积（m³）</Name>
+            </QtyField>
+            <BasedataField action="edit" oid="bzY7MBYd00">
+              <Name>产品型号</Name>
+            </BasedataField>
+            <BasedataPropField action="edit" oid="dSldor2Wfo">
+              <Name>财务分类</Name>
+            </BasedataPropField>
+            <DecimalField action="edit" oid="YA591bX88T">
+              <Name>输出功率（W）</Name>
+            </DecimalField>
+            <BasedataField action="edit" oid="QpNIVwkEsJ">
+              <Name>等级</Name>
+            </BasedataField>
+            <DecimalField action="edit" oid="LFaMqV1UE9">
+              <Name>额定功率（W）</Name>
+            </DecimalField>
+            <TextField action="edit" oid="gS1BfTgng4">
+              <Name>转换效率（%）</Name>
+            </TextField>
+            <BasedataField action="edit" oid="O1mhP2TsWK">
+              <Name>品牌</Name>
+            </BasedataField>
+            <PriceField action="edit" oid="RaQ8ehXeNr">
+              <Name>单价</Name>
+            </PriceField>
+            <BasedataField action="edit" oid="4IacczwpQM">
+              <Name>税率</Name>
+            </BasedataField>
+            <DecimalField action="edit" oid="6t957vcU8k">
+              <Name>税率(%)</Name>
+            </DecimalField>
+            <AmountField action="edit" oid="unqbDJf1z1">
+              <Name>不含税金额</Name>
+            </AmountField>
+            <AmountField action="edit" oid="n9ikRvHHWC">
+              <Name>含税金额</Name>
+            </AmountField>
+            <AmountField action="edit" oid="sT61rvRYis">
+              <Name>税额</Name>
+            </AmountField>
+            <OrgField action="edit" oid="VGuMe51c9b">
+              <Name>费用承担部门</Name>
+            </OrgField>
+            <AssistantField action="edit" oid="6ygr7WxjlP">
+              <Name>发货基地</Name>
+            </AssistantField>
+            <TextField action="edit" oid="ZACeF04saD">
+              <Name>境内货源地</Name>
+            </TextField>
+            <EntryEntity action="edit" oid="cXo19K0W82">
+              <Name>费用明细</Name>
+            </EntryEntity>
+            <ModifierField action="edit" oid="IV2Q9ItFw9">
+              <Name>修改人</Name>
+            </ModifierField>
+            <ModifyDateField action="edit" oid="WZIA6V9ipc">
+              <Name>修改日期</Name>
+            </ModifyDateField>
+            <BasedataField action="edit" oid="YuIbrOiB2N">
+              <Name>费用项目</Name>
+            </BasedataField>
+            <QtyField action="edit" oid="JUGnwIIeZc">
+              <Name>数量</Name>
+            </QtyField>
+            <CurrencyField action="edit" oid="7vKcHqjM6X">
+              <Name>币别</Name>
+            </CurrencyField>
+            <PriceField action="edit" oid="bUZacvrWsi">
+              <Name>净价</Name>
+            </PriceField>
+            <PriceField action="edit" oid="JgXE4OvtMt">
+              <Name>含税单价</Name>
+            </PriceField>
+            <CheckBoxField action="edit" oid="M6IcT7BeJ8">
+              <Name>是否含税</Name>
+            </CheckBoxField>
+            <BasedataField action="edit" oid="3dAgJFmk3b">
+              <Name>税率</Name>
+            </BasedataField>
+            <AmountField action="edit" oid="KBpFDZpf9t">
+              <Name>不含税金额</Name>
+            </AmountField>
+            <AmountField action="edit" oid="QIS0JXFldG">
+              <Name>税额</Name>
+            </AmountField>
+            <AmountField action="edit" oid="8b3gpCBU23">
+              <Name>含税金额</Name>
+            </AmountField>
+            <BasedataField action="edit" oid="8StsefqJer">
+              <Name>始发港区</Name>
+            </BasedataField>
+            <BasedataField action="edit" oid="5hR878esRM">
+              <Name>贸易国</Name>
+            </BasedataField>
+            <BasedataField action="edit" oid="886UjotxAW">
+              <Name>运抵国</Name>
+            </BasedataField>
+            <TextField action="edit" oid="o63xV06ttt">
+              <Name>提单号</Name>
+            </TextField>
+            <BigIntField action="edit" oid="RdYIIqyplq">
+              <Name>国际运输任务ID</Name>
+            </BigIntField>
+            <AttachmentField action="edit" oid="2I6yLPsFRY">
+              <Name>清关附件</Name>
+            </AttachmentField>
+            <AttachmentField action="edit" oid="6sI9Q5eBAy">
+              <Name>其他</Name>
+            </AttachmentField>
+            <BigIntField action="edit" oid="dGcbBAEWTb">
+              <Name>物料明细行ID</Name>
+            </BigIntField>
+            <TextField action="edit" oid="d6k0R3vExb">
+              <Name>关务代理</Name>
+            </TextField>
+            <BillStatusField action="edit" oid="T2IJy017Ew">
+              <StatusItems>
+                <StatusItem action="edit" oid="1">
+                  <statusname>待清关</statusname>
+                </StatusItem>
+                <StatusItem action="edit" oid="2">
+                  <statusname>单证已上传</statusname>
+                </StatusItem>
+                <StatusItem action="edit" oid="3">
+                  <statusname>单证已审核</statusname>
+                </StatusItem>
+                <StatusItem action="edit" oid="5A92FKOIHL+J">
+                  <statusname>驳回</statusname>
+                </StatusItem>
+              </StatusItems>
+              <Name>清关状态</Name>
+            </BillStatusField>
+            <OrgField action="edit" oid="Gk3Sia5N8P">
+              <Name>销售组织</Name>
+            </OrgField>
+            <ComboField action="edit" oid="GHdwuuJKXp">
+              <Name>是否结算费用</Name>
+              <Items>
+                <ComboItem action="edit" oid="S">
+                  <Caption>是</Caption>
+                </ComboItem>
+                <ComboItem action="edit" oid="F">
+                  <Caption>否</Caption>
+                </ComboItem>
+              </Items>
+            </ComboField>
+            <UserField action="edit" oid="kdRim95jBN">
+              <Name>物流负责人</Name>
+            </UserField>
+            <TextField action="edit" oid="jKPLbyfbTz">
+              <Name>储运托单号</Name>
+            </TextField>
+            <TextField action="edit" oid="TwxRkZ2S4u">
+              <Name>品牌名称</Name>
+            </TextField>
+            <TextField action="edit" oid="Ad52z63Aur">
+              <Name>申报要素</Name>
+            </TextField>
+            <TextField action="edit" oid="7WfWQkBpKn">
+              <Name>报关中文名</Name>
+            </TextField>
+            <TextField action="edit" oid="zL6cG0rgw4">
+              <Name>报关英文名称</Name>
+            </TextField>
+            <TextField action="edit" oid="DQFvm9DQP0">
+              <Name>产品型号</Name>
+            </TextField>
+            <UserField action="edit" oid="w1uM4fhmb5">
+              <Name>单证审核人</Name>
+            </UserField>
+            <DateTimeField action="edit" oid="f7s9WsVH71">
+              <Name>单证审核时间</Name>
+            </DateTimeField>
+            <OrgField action="edit" oid="hrbWiqfKI8">
+              <Name>费用归属部门</Name>
+            </OrgField>
+            <CheckBoxField action="edit" oid="0vB1m1bXhF">
+              <Name>已推送结算</Name>
+            </CheckBoxField>
+          </Items>
+        </EntityMetadata>
+      </DataXml>
+      <Name>Document Template with Organization</Name>
+      <Id>56C89T765W6H</Id>
+      <LocaleId>en_US</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1772270247923</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>5OPCUVSYF7U=</MasterId>
+  <Id>5OPCUVSYF7U=</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdcd_dy_black_case</Number>
+      <PkId>5OPCUVU870IG</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>空白动态表单样例</Name>
+      <Id>5OPCUVSYF7U=</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdcd_dy_black_case</Number>
+      <PkId>5OPCUVUI6FBT</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>空白动态表单样例</Name>
+      <Id>5OPCUVSYF7U=</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1775030438500</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

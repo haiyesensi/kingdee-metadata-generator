@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>5OPD2IA1ASNE</MasterId>
+  <Id>5OPD2IA1ASNE</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdcd_bos_baseorgtpl_case</Number>
+      <PkId>5OPD2IFQDZ4X</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>bos_baseorgtpl样例</Name>
+      <Id>5OPD2IA1ASNE</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdcd_bos_baseorgtpl_case</Number>
+      <PkId>5OPD2IHA55OE</PkId>
+      <DataXml>
+        <EntityMetadata>
+          <Items>
+            <MuliLangTextField>
+              <Features>
+                <Features>
+                  <Copyable>false</Copyable>
+                  <Ver>1</Ver>
+                </Features>
+              </Features>
+              <Id>8oq6R4m9CF</Id>
+              <Index>1</Index>
+              <DefValue/>
+              <Name>名称</Name>
+              <FieldName>fname</FieldName>
+              <EmptyText>名称不能为空</EmptyText>
+              <Key>name</Key>
+              <MustInput>true</MustInput>
+              <GL>true</GL>
+            </MuliLangTextField>
+          </Items>
+        </EntityMetadata>
+      </DataXml>
+      <Name>bos_baseorgtpl样例</Name>
+      <Id>5OPD2IA1ASNE</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1775030596480</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

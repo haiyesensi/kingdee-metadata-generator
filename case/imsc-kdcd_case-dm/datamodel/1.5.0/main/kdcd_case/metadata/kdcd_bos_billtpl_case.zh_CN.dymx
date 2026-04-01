@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>5OPCXYOR91+3</MasterId>
+  <Id>5OPCXYOR91+3</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdcd_bos_billtpl_case</Number>
+      <PkId>5OPCXYVXG/TL</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>bos_billtpl样例</Name>
+      <Id>5OPCXYOR91+3</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdcd_bos_billtpl_case</Number>
+      <PkId>5OPCXYXH+XUI</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>bos_billtpl样例</Name>
+      <Id>5OPCXYOR91+3</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1775030488850</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

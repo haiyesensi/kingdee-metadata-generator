@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <Multilanguage>false</Multilanguage>
+  <MasterId>5OPD2IA1ASNE</MasterId>
+  <BizappId>5OPCMKRESKUU</BizappId>
+  <Id>5OPD2IA1ASNE</Id>
+  <DesignMetas>
+    <DesignFormMeta>
+      <DevType>0</DevType>
+      <ModifyDate>1775030596480</ModifyDate>
+      <DataXml>
+        <FormMetadata>
+          <Isv>kdcd</Isv>
+          <Id>5OPD2IA1ASNE</Id>
+          <Key>kdcd_bos_baseorgtpl_case</Key>
+          <EntityId>5OPD2IA1ASNE</EntityId>
+          <EnableGlobalExtLimits>true</EnableGlobalExtLimits>
+          <ParentId>ab7efc31000015ac</ParentId>
+          <BizappId>5OPCMKRESKUU</BizappId>
+          <IsvSign/>
+          <Name>bos_baseorgtpl样例</Name>
+          <InheritPath>1942c188000065ac,ab7efc31000015ac</InheritPath>
+          <Items>
+            <BasedataFormAp action="edit" oid="1942c188000064ac">
+              <MobListMeta>
+                <FormMetadata>
+                  <Items>
+                    <BillListAp action="edit" oid="_BillList_">
+                      <EntityId>5OPD2IA1ASNE</EntityId>
+                    </BillListAp>
+                  </Items>
+                </FormMetadata>
+              </MobListMeta>
+              <Id>5OPD2IA1ASNE</Id>
+              <BackColor>#E2E7EF</BackColor>
+              <Name>bos_baseorgtpl样例</Name>
+              <JsPlugins>
+                <Plugin>
+                  <FPK>VicxEHhe</FPK>
+                  <ClassName>5OPD2IA1ASNE_VicxEHhe</ClassName>
+                  <SourceNumber>kdcd_bos_baseorgtpl_case</SourceNumber>
+                  <Enabled>true</Enabled>
+                  <SourceName>bos_baseorgtpl样例</SourceName>
+                </Plugin>
+              </JsPlugins>
+              <Key>kdcd_bos_baseorgtpl_case</Key>
+              <MobMeta>
+                <FormMetadata>
+                  <Items>
+                    <MobileBillFormAp action="edit" oid="cc7e360600000aac">
+                      <JsPlugins>
+                        <Plugin>
+                          <FPK>ILqgFiVd</FPK>
+                          <ClassName>5OPD2IA1ASNE_mob_ILqgFiVd</ClassName>
+                          <SourceNumber>kdcd_bos_baseorgtpl_case_mob</SourceNumber>
+                          <Enabled>true</Enabled>
+                          <SourceName>bos_baseorgtpl样例</SourceName>
+                        </Plugin>
+                      </JsPlugins>
+                    </MobileBillFormAp>
+                  </Items>
+                </FormMetadata>
+              </MobMeta>
+              <ListMeta>
+                <FormMetadata>
+                  <Items>
+                    <FilterGridViewAp action="edit" oid="filtergridview">
+                      <NewFilter>true</NewFilter>
+                    </FilterGridViewAp>
+                  </Items>
+                </FormMetadata>
+              </ListMeta>
+            </BasedataFormAp>
+            <FlexPanelAp action="edit" oid="PxNfkkak4s">
+              <Grow>0</Grow>
+              <BackColor>#ffffff</BackColor>
+              <Style>
+                <Style>
+                  <Border>
+                    <Border>
+                      <Top>10px_solid_#E2E7EF</Top>
+                      <Left>10px_solid_#E2E7EF</Left>
+                      <Bottom>10px_solid_#E2E7EF</Bottom>
+                      <Right>10px_solid_#E2E7EF</Right>
+                    </Border>
+                  </Border>
+                  <Padding>
+                    <Padding>
+                      <Left>2px</Left>
+                      <Right action="reset"/>
+                    </Padding>
+                  </Padding>
+                </Style>
+              </Style>
+            </FlexPanelAp>
+            <BarItemAp action="edit" oid="4CNTAsZdaN">
+              <Invisible>true</Invisible>
+              <Hidden action="reset"/>
+            </BarItemAp>
+            <BarItemAp action="edit" oid="PubXYtLD8J">
+              <Invisible>true</Invisible>
+              <Hidden action="reset"/>
+            </BarItemAp>
+            <FieldsetPanelAp action="edit" oid="STdfsCCFTj">
+              <Invisible>true</Invisible>
+              <Hidden action="reset"/>
+            </FieldsetPanelAp>
+          </Items>
+        </FormMetadata>
+      </DataXml>
+      <ModifierId>1954997456525680640</ModifierId>
+      <EntityId>5OPD2IA1ASNE</EntityId>
+      <ModelType>BaseFormModel</ModelType>
+      <Isv>kdcd</Isv>
+      <Version>1775030596480</Version>
+      <ParentId>ab7efc31000015ac</ParentId>
+      <MasterId></MasterId>
+      <Number>kdcd_bos_baseorgtpl_case</Number>
+      <BizappId>5OPCMKRESKUU</BizappId>
+      <IsvSign></IsvSign>
+      <Id>5OPD2IA1ASNE</Id>
+      <InheritPath>1942c188000065ac,ab7efc31000015ac</InheritPath>
+    </DesignFormMeta>
+    <DesignEntityMeta>
+      <DevType>0</DevType>
+      <ModifyDate>1775030596498</ModifyDate>
+      <DataXml>
+        <EntityMetadata>
+          <Isv>kdcd</Isv>
+          <Id>5OPD2IA1ASNE</Id>
+          <EnableGlobalExtLimits>true</EnableGlobalExtLimits>
+          <ParentId>ab7efc31000015ac</ParentId>
+          <BizappId>5OPCMKRESKUU</BizappId>
+          <IsvSign/>
+          <Name>bos_baseorgtpl样例</Name>
+          <InheritPath>1942c188000065ac,ab7efc31000015ac</InheritPath>
+          <Items>
+            <BaseEntity action="edit" oid="1942c188000066ac">
+              <dbRoute>secd</dbRoute>
+              <Id>5OPD2IA1ASNE</Id>
+              <Name>bos_baseorgtpl样例</Name>
+              <Template action="reset"/>
+              <Key>kdcd_bos_baseorgtpl_case</Key>
+              <NetworkControl>
+                <NetCtrlOperation>
+                  <OperationKey>submit</OperationKey>
+                  <GroupId>default_netctrl</GroupId>
+                  <Id>c91d5125000034ac</Id>
+                  <Key>default_netctrl_submit</Key>
+                </NetCtrlOperation>
+              </NetworkControl>
+              <DefaultPageSetting>{"mblist":"","pclist":"","pcbill":"","mbbill":""}</DefaultPageSetting>
+            </BaseEntity>
+            <MuliLangTextField action="edit" oid="8oq6R4m9CF">
+              <GL>true</GL>
+            </MuliLangTextField>
+            <MuliLangTextField action="edit" oid="8oq6R4m9CF">
+              <GL>true</GL>
+            </MuliLangTextField>
+            <MuliLangTextField>
+              <Features>
+                <Features>
+                  <Copyable>false</Copyable>
+                  <Ver>1</Ver>
+                </Features>
+              </Features>
+              <Id>8oq6R4m9CF</Id>
+              <Index>1</Index>
+              <DefValue/>
+              <Name>名称</Name>
+              <FieldName>fname</FieldName>
+              <EmptyText>名称不能为空</EmptyText>
+              <Key>name</Key>
+              <MustInput>true</MustInput>
+              <GL>true</GL>
+            </MuliLangTextField>
+          </Items>
+        </EntityMetadata>
+      </DataXml>
+      <ModelType>BaseFormModel</ModelType>
+      <Isv>kdcd</Isv>
+      <Version>1775030596498</Version>
+      <ParentId>ab7efc31000015ac</ParentId>
+      <MasterId></MasterId>
+      <Number>kdcd_bos_baseorgtpl_case</Number>
+      <BizappId>5OPCMKRESKUU</BizappId>
+      <Id>5OPD2IA1ASNE</Id>
+      <InheritPath>1942c188000065ac,ab7efc31000015ac</InheritPath>
+    </DesignEntityMeta>
+  </DesignMetas>
+  <Version>1775030596480</Version>
+  <BOSVersion>1.0</BOSVersion>
+  <BizunitId>5OPCNA3G0PEK</BizunitId>
+</DeployMetadata>

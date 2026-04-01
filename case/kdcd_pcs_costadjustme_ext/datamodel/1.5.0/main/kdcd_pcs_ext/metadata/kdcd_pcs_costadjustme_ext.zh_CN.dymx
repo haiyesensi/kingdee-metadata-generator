@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>2=4=MBYT4FIW</MasterId>
+  <Id>5NBCDQ/TFQY0</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdcd_pcs_costadjustme_ext</Number>
+      <PkId>5NBCF6ZYKNYE</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>成本调整</Name>
+      <Id>5NBCDQ/TFQY0</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdcd_pcs_costadjustme_ext</Number>
+      <PkId>5NBCF7/WSFRZ</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>成本调整</Name>
+      <Id>5NBCDQ/TFQY0</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1773711417204</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

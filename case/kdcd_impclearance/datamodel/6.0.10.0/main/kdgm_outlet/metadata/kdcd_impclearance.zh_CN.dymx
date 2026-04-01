@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>56C89T765W6H</MasterId>
+  <Id>56C89T765W6H</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdcd_impclearance</Number>
+      <PkId>5LVFKY/=/TV7</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>进口清关任务单</Name>
+      <Id>56C89T765W6H</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdcd_impclearance</Number>
+      <PkId>5LVFKY1ASZ2H</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>进口清关任务单</Name>
+      <Id>56C89T765W6H</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1772270247923</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>
